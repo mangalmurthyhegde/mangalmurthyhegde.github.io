@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Namma Civic</title>
+<meta name="description" content="Privacy policy for Namma Civic, an independent civic issue-reporting platform for Bengaluru.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #000; color: #f2f2f2; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+  h1 { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 2rem; letter-spacing: .04em; margin: 0 0 8px; }
+  .updated { color: #a8a8a8; margin: 0 0 32px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+  p { margin: 0 0 16px; color: #d4d4d4; }
+  ul { margin: 0 0 16px; padding-left: 20px; color: #d4d4d4; }
+  li { margin-bottom: 6px; }
+  a { color: #7dd3a8; }
+  footer { margin-top: 48px; color: #8a8a8a; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Namma Civic — last updated 11 December 2026.</p>
+
+  <p>Namma Civic is an independent civic issue-reporting platform for Bengaluru, built as a student project at KNS Institute of Technology. This policy explains what data the app collects, how it is used, and how it is protected.</p>
+
+  <h2>Data you provide</h2>
+  <ul>
+    <li><strong>Account details:</strong> your name, email address, and phone number (optional) when you register.</li>
+    <li><strong>Reports:</strong> the issue description, category, photo, and location you submit. Report locations shown on the public map are generalised by about 150 metres to protect your privacy.</li>
+    <li><strong>Photos:</strong> photos you attach to a report. Location data embedded in photos is removed before storage.</li>
+  </ul>
+
+  <h2>Sign-in and email (Google user data)</h2>
+  <p>Sign-in uses email and password, followed by a six-digit code sent to your email. The app uses the Gmail API with the <strong>send-only</strong> scope (<code>gmail.send</code>) to send that code from the app's Gmail account. The app <strong>does not read, list, or access your emails</strong>, and it does not access your Gmail inbox, messages, labels, or settings in any way. The only Google user data the app touches is the act of sending an email on your behalf for sign-in verification and password resets. No Google user data is shared with any third party, and no Google user data is used for advertising.</p>
+
+  <h2>How data is stored and protected</h2>
+  <ul>
+    <li>Account and report data is stored in a Supabase Postgres database; photos are stored in private Supabase Storage. Access is restricted to the app's server using its private service key.</li>
+    <li>Passwords are stored only as salted hashes, never in plain text.</li>
+    <li>Sign-in sessions use signed tokens that expire after 7 days; signing out clears them. Password resets invalidate all earlier sessions.</li>
+    <li>Only reports approved by staff appear on the public map. Staff actions are recorded in an audit log.</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>We do not sell your data. Approved reports (issue, category, photo, and generalised location) are visible on the public map. Your name, email, and phone number are never shown publicly. Data is shared with service providers only as needed to run the app (Supabase for hosting data, Google for sending email).</p>
+
+  <h2>Your choices</h2>
+  <p>You can ask for your account and reports to be deleted by contacting the project team through the app. Deleting your account removes your personal details; approved reports already published on the public map may be kept in anonymised form.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: contact the Namma Civic project team at KNS Institute of Technology, Bengaluru, through the app's contact channels.</p>
+
+  <footer><a href="/">← Back to Namma Civic</a></footer>
+</main>
+</body>
+</html>
